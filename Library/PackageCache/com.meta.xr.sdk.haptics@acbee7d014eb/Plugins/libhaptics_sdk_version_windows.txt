@@ -1,0 +1,1 @@
+Haptics Native SDK 1.0.0-beta.2 (9d58639475d6+), built on 2025-08-29T11:33:26Z for Windows

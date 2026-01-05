@@ -1,0 +1,1 @@
+Haptics Native SDK 1.0.0-beta.2 (f2efbdcded97+), built on 2025-10-02T10:12:17Z for macOS
